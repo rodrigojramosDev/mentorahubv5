@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "atualizado_em": "2026-12-30",
+  "trilhas": [
+    {
+      "id": "gm-tr-eletrica",
+      "titulo": "Trilha Elétrica & Segurança",
+      "curso": "Edificações & Energias Renováveis",
+      "descricao": "Sequência prática de corrente, potência e consumo com foco em segurança e leitura de placa.",
+      "missoes": [
+        "EL-01",
+        "EL-02"
+      ],
+      "semente_padrao": null,
+      "link_estudo": "../trilhas/",
+      "link_label": "Revisar NBR 5410 e NRs em Trilhas Técnicas"
+    },
+    {
+      "id": "gm-tr-renovaveis",
+      "titulo": "Trilha Solar & Viabilidade",
+      "curso": "Técnico em Sistemas de Energias Renováveis",
+      "descricao": "Agrupa geração fotovoltaica, dimensionamento de placas e análise de sombreamento em sequência.",
+      "missoes": [
+        "RJ-01",
+        "ER-02",
+        "NEG-01"
+      ],
+      "semente_padrao": null,
+      "link_estudo": "../trilhas/",
+      "link_label": "Revisar Orçamentos Renováveis e Lei 14.300"
+    },
+    {
+      "id": "gm-tr-edificacoes",
+      "titulo": "Trilha Edificações & Obra",
+      "curso": "Técnico em Edificações",
+      "descricao": "Combina hidráulica básica e levantamento de área e insumos para pintura e acabamento.",
+      "missoes": [
+        "HI-01",
+        "HI-02",
+        "PI-01",
+        "PI-02"
+      ],
+      "semente_padrao": null,
+      "link_estudo": "../trilhas/",
+      "link_label": "Revisar Orçamentos de Edificações (QTO/SINAPI)"
+    }
+  ]
+}
